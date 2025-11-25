@@ -1,0 +1,9 @@
+.left-main-container{
+    display: none;
+}
+.left-container{
+    display: none;
+}
+.left-main-container.show{
+    display: block;
+}

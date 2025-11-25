@@ -1,0 +1,183 @@
+@media(max-width:1318px){
+    .left-container{
+        width:7%;
+    }
+    .header-links-container{
+        padding-left:6.5%;
+    }
+    #chevron-left-btn{
+        margin-left:7.2%;
+    }
+    .long-video-links-container{
+        padding-left:9%;
+    }
+    .padding-left{
+        padding-left:17%;
+    }
+    .left-main-container{
+        width:17%
+    }
+    .long-video-links-container-padding{
+        padding-left:18%;
+    }
+    .box{
+        width:32%;
+    }
+    .box-content span{
+        font-size:.9rem;
+    }
+}
+@media(max-width:1140px){
+    .nav-input{
+        max-width:600px;
+    }
+    .input-feild{
+        max-width:600px;
+    }
+    .padding-left{
+        padding-left:20%;
+    }
+    #chevron-left-btn.chevron-left-btn-padding{
+        padding-left:7%;
+    }
+    .left-main-container{
+        width:20%;
+    }
+    .long-video-links-container-padding{
+        padding-left:22%;
+    }
+    .left-main-container{
+        left:-100%;
+        transform:.1s all ease;
+    }
+    .left-main-container.show{
+        left:0%;
+
+    }
+    .box{
+        width:48%;
+        margin-bottom:2.5rem;
+    }
+    .box.box-padding-left{
+        width:48%;
+        margin-bottom:0;
+    }
+    .box .box-image{
+        height:270px;
+        border-radius:16px;
+
+    }
+
+    
+}
+@media(max-width:1024px){
+    .nav-input{
+        max-width:500px;
+    }
+    .input-feild{
+        max-width:500px;
+    }
+    .padding-left{
+        padding-left:23%;
+    }
+    #chevron-left-btn.chevron-left-btn-padding{
+        padding-left:9.5%;
+    }
+    .left-main-container{
+        width:23%;
+    }
+    .long-video-links-container-padding{
+        padding-left:24%;
+    }
+    .box{
+        margin-bottom:4rem;
+    }
+}
+
+@media(max-width:768px){
+    nav{
+        padding:.1rem 1.3rem;
+    }
+    #logo{
+        width:70px;
+        margin-right:1rem;
+    }
+    .input-feild{
+        margin-right:.5rem;
+    }
+    .input-feild input{
+        padding:.6rem 1.2rem;
+    }
+    .nav-input #microphone{
+        margin-right:.5rem;
+    }
+    .plus-create-box{
+        margin-right:1rem;
+    }
+    .bell-icon i{
+        margin-right:1rem;
+    }
+    .notification{
+        right:8px;
+        font-size:.5rem;
+    }
+    .plus-create-box{
+        padding:.5rem .8rem;
+    }
+    .plus-create-box i{
+        font-size:.8rem;
+    }
+    #main-container{
+        top:45px;
+
+    }
+
+    .left-container{
+        width:10%;
+        top:45px;
+    }
+    #chevron-left-btn{
+        left:2%;
+    }
+    .left-main-container{
+        width:30%;
+        top:45px;
+    }
+    .header-links-container{
+        padding-left:9%;
+    }
+    .box{
+        width:48%;
+        margin-bottom:1rem;
+    }
+    .box .box-image{
+        height:200px;
+        border-radius:16px;
+
+    }
+    .box.box-padding-left .box-image{
+        height:200px;
+    }
+    .long-video-links-container{
+        padding-left:10%;
+    }
+    .padding-left{
+        padding-left:9%
+    }
+
+    .long-video-links-container-padding{
+        padding-left:10%;
+    }
+    .header-link{
+        gap:.5rem;
+    }
+    .header-link a{
+        font-size:.8rem;
+    }
+    .box-content .views{
+        font-size:.8rem;
+    }
+    .box-content .time{
+        font-size:.8rem;
+    }
+}
